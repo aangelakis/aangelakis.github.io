@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="canonical" href="https://aangelakis.github.io/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alexandros Angelakis · Speech & Machine Learning</title>
+<meta name="description" content="Research by Alexandros Angelakis on speech processing, machine learning and Greek speech synthesis. Publications, projects and academic background.">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {
+  var saved;
+  try { saved = localStorage.getItem('angelakis-theme'); } catch (_) {}
+  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head><body id="about">
+<header><a href="#about" aria-label="Alexandros Angelakis, home"><svg width="66" height="42" viewBox="0 0 66 42" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M2 21H9C15 21 15 7 19 7S23 35 27 35 31 2 35 2 39 40 43 40 47 12 51 12 54 21 59 21H64"/></svg></a>
+<nav><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#background">Background</a><a class="cv" href="assets/pdf/cv.pdf" target="_blank" rel="noopener"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 1H9L14 6V17H2ZM9 1V6H14M5 10H11M5 13H10"/></svg>CV</a><button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="moon-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg><svg class="sun-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.93 4.93l2.12 2.12m9.9 9.9 2.12 2.12M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"/></svg></button></nav></header>
+<main>
+<div class="intro"><div>
+<h1>Alexandros<br><i>Angelakis</i></h1>
+<p>My interests span deep learning, generative AI, signal processing (especially speech), and machine learning.</p>
+<div class="links"><a href="mailto:aggelakisal@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+<a href="https://github.com/aangelakis"><svg viewBox="0 0 24 24"><path d="M12 .7a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.1c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .7"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/alexandrosangelakis"><svg viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="2"/><path fill="white" d="M5 9h3v10H5zm5 0h3v1.4c2-3 6-2 6 2.5V19h-3v-5c0-3-3-3-3 0v5h-3z"/><circle fill="white" cx="6.5" cy="5.9" r="1.8"/></svg>LinkedIn</a></div>
+</div>
+<figure><img src="portrait.jpg" alt="Alexandros Angelakis" width="1944" height="1944"><figcaption>Heraklion, Crete</figcaption></figure></div>
+<div class="instrument">
+<audio preload="auto" src="welcome.wav"></audio>
+<div class="plot"><img class="plot-light" src="amplitude.png" alt="Waveform of the Greek greeting"><img class="plot-dark" src="amplitude-dark.png" alt="Waveform of the Greek greeting"><span></span></div>
+<div class="controls"><button type="button" class="play-greeting" aria-label="Play Greek greeting"><span></span><b><span class="greeting-text" lang="el">Καλώς ήρθατε στην ιστοσελίδα μου!</span> <small class="translation" lang="en">(Welcome to my website!)</small></b></button><output aria-live="off">0.00 s</output></div>
+<div class="plot"><img class="plot-light" src="frequency.png" alt="Spectrogram of the greeting, with frequencies from 0 to 8 kHz and time increasing from left to right"><img class="plot-dark" src="frequency-dark.png" alt="Spectrogram of the greeting, with frequencies from 0 to 8 kHz and time increasing from left to right"><span></span></div>
+<div class="model-credit"><span>AI-generated speech</span> · <a href="https://huggingface.co/aangelakis/STOMA-VoxCPM2-F-LoRA">STOMA-VoxCPM2-F-LoRA</a></div>
+</div>
+<section id="publications"><h2>Publications</h2><div>
+<article><label>IberSPEECH · 2026</label><h3>Adaptive AM-FM Decomposition of Speech for Parkinson’s Disease Classification</h3><p><strong>A. Angelakis</strong> and G. P. Kafentzis</p><em>Best Paper Candidate</em><div class="resource-links"><a href="https://www.isca-archive.org/iberspeech_2026/angelakis26_iberspeech.html">Read paper</a><a href="https://github.com/aangelakis/PD-Classification">GitHub</a></div></article>
+<article><label>Language Resources and Evaluation · 2026</label><h3>STOMA: A Multi-Speaker Greek Speech Corpus</h3><p>M. Raptakis, S. M. Moutzouri, C. Giannaros, A. Kechagia, O. Simantiraki, <strong>A. Angelakis</strong>, Y. Stylianou, G. P. Kafentzis and Y. Pantazis</p><div class="resource-links"><a href="https://doi.org/10.1007/s10579-026-09973-1">Read paper</a><a href="https://huggingface.co/datasets/aangelakis/STOMA">Speech dataset</a><a href="https://github.com/aangelakis/STOMA">GitHub</a></div></article>
+</div></section>
+<section id="research"><h2>Research</h2><div>
+<details open><summary>Speech and health</summary><p>For my MSc thesis, I studied how changes in the amplitude and frequency of speech can help distinguish speakers with Parkinson’s disease. I worked with Dr. George Kafentzis at the <a href="https://www.csd.uoc.gr/~sspl/">Speech Signal Processing Lab</a>, where I also trained models to detect tuberculosis from cough recordings.</p><div class="resource-links"><a href="https://elocus.lib.uoc.gr//dlib/e/7/1/attached-metadata-dlib-1792751235-995205-30889/MSc__Aggelakis.pdf">Read my thesis</a><a href="https://github.com/aangelakis/PD-Classification">GitHub</a></div></details>
+<details><summary>Greek speech synthesis</summary><p>I helped build and evaluate STOMA, a collection of Greek speech from multiple speakers. To test how well the recordings support speech synthesis, I trained FastSpeech2, VITS, Tacotron2 and HiFi-GAN using ESPnet.</p><div class="resource-links"><a href="https://github.com/aangelakis/STOMA">GitHub</a><a href="https://huggingface.co/aangelakis/models">Speech models</a></div></details>
+<details><summary>NeuroDiMe</summary><p>How far apart are two probability distributions? At the <a href="https://www.iacm.forth.gr/divisions/numerical-analysis-computational-systems/data-science">Data Science Lab at IACM–FORTH</a>, I led development of NeuroDiMe, a Python library that uses neural networks to estimate statistical distances. It supports PyTorch, JAX and TensorFlow. I worked with Dr. Yannis Pantazis from 2022 to 2026.</p><div class="resource-links"><a href="https://github.com/YannisPantazis/neuroDiME">GitHub</a><a href="https://neurodime.readthedocs.io/en/latest/index.html">Documentation</a></div></details>
+<details><summary>Water distribution networks</summary><p>At IACM–FORTH, I developed graph traversal algorithms to identify where to place sensors so that leaks in a water network could be located more accurately.</p><div class="resource-links"><a href="https://github.com/aangelakis/Optimal_Sensor_Placement">GitHub</a></div></details>
+</div></section>
+<section id="background"><h2>Background</h2><div>
+<article><label><a href="https://www.csd.uoc.gr/">University of Crete</a></label><h3>Education</h3><p>MSc in Computer Science and Engineering (9.64/10) and BSc in Computer Science (8.77/10).</p></article>
+<article><h3>Teaching and mentoring</h3><p>I served as a Teaching Assistant for Applied Mathematics for Engineers, Probabilities, Digital Signal Processing, Digital Speech Signal Processing, and Information System Analysis and Design. I also mentored first-year students through STEER and introduced high school students to our lab’s speech research.</p></article>
+<article><h3>Scholarships</h3><p>I received four scholarships from the State Scholarships Foundation (IKY) between 2020 and 2023, as well as the Chrysanthos and Anastasia Karidis Scholarship for my national entrance exam results.</p></article></div></section>
+</main><footer><a href="mailto:aggelakisal@gmail.com">aggelakisal@gmail.com</a><a href="https://www.researchgate.net/profile/Alexandros-Angelakis-4">ResearchGate</a><a href="https://scholar.google.com/citations?user=zue33uoAAAAJ&amp;hl=en">Google Scholar</a><a href="#about">Back to top</a></footer>
+<script src="theme.js"></script>
+<script src="signal.js"></script></body></html>
