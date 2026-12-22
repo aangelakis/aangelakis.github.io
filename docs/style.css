@@ -80,3 +80,15 @@ html[data-theme="dark"] .play-greeting.playing > span:after{background:#1a1918;b
 @media(max-width:690px){nav{gap:12px}.theme-toggle{width:32px;height:32px}.theme-toggle svg{width:18px;height:18px}.controls .translation{font-size:.82rem}}
 @media(max-width:390px){nav{gap:9px}.theme-toggle{width:28px;height:28px}.theme-toggle svg{width:16px;height:16px}}
 html[data-theme="dark"] .links a[href*="linkedin.com"] svg [fill="white"]{fill:#1a1918}
+
+/* STOMA speaker selector */
+.voice-picker{display:flex;align-items:center;gap:5px;margin-left:auto;white-space:nowrap;flex:none}
+.voice-picker .voice-label{font:.83rem/1.5 monospace;color:#615e57;margin-right:5px}
+.voice-picker button{display:grid;place-items:center;min-width:34px;height:34px;font:500 .85rem/1 DM,sans-serif;border:var(--line);border-radius:4px;padding:0 6px}
+.voice-picker button[aria-pressed="true"]{color:#faf9f4;background:var(--red);border-color:var(--red)}
+.voice-picker button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+html[data-theme="dark"] .voice-picker .voice-label{color:#b4aaa0}
+html[data-theme="dark"] .voice-picker button[aria-pressed="true"]{color:#1a1918}
+.controls output{margin-left:0;white-space:nowrap;min-width:4.7em;text-align:right}
+@media(max-width:1020px){.controls{flex-wrap:wrap;column-gap:12px;row-gap:12px}.voice-picker{margin-left:0}.controls output{margin-left:auto}}
+@media(max-width:690px){.controls{align-items:center}.controls .play-greeting{width:100%}.voice-picker button{min-width:33px;height:33px}.voice-picker{gap:4px}}

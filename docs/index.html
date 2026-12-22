@@ -29,7 +29,14 @@
 <div class="instrument">
 <audio preload="auto" src="welcome.wav"></audio>
 <div class="plot"><img class="plot-light" src="amplitude.png" alt="Waveform of the Greek greeting"><img class="plot-dark" src="amplitude-dark.png" alt="Waveform of the Greek greeting"><span></span></div>
-<div class="controls"><button type="button" class="play-greeting" aria-label="Play Greek greeting"><span></span><b><span class="greeting-text" lang="el">Καλώς ήρθατε στην ιστοσελίδα μου!</span> <small class="translation" lang="en">(Welcome to my website!)</small></b></button><output aria-live="off">0.00 s</output></div>
+<div class="controls"><button type="button" class="play-greeting" aria-label="Play Greek greeting"><span></span><b><span class="greeting-text" lang="el">Καλώς ήρθατε στην ιστοσελίδα μου!</span> <small class="translation" lang="en">(Welcome to my website!)</small></b></button><div class="voice-picker" role="group" aria-label="Select STOMA voice"><span class="voice-label">Voice</span>
+<button type="button" data-voice="F" aria-label="F, female speaker" aria-pressed="true" title="Speaker F">F</button>
+<button type="button" data-voice="M" aria-label="M, male speaker" aria-pressed="false" title="Speaker M">M</button>
+<button type="button" data-voice="F1" aria-label="F1, female speaker" aria-pressed="false" title="Speaker F1">F1</button>
+<button type="button" data-voice="F2" aria-label="F2, female speaker" aria-pressed="false" title="Speaker F2">F2</button>
+<button type="button" data-voice="M1" aria-label="M1, male speaker" aria-pressed="false" title="Speaker M1">M1</button>
+<button type="button" data-voice="M2" aria-label="M2, male speaker" aria-pressed="false" title="Speaker M2">M2</button>
+</div><output aria-live="off">0.00 s</output></div>
 <div class="plot"><img class="plot-light" src="frequency.png" alt="Spectrogram of the greeting, with frequencies from 0 to 8 kHz and time increasing from left to right"><img class="plot-dark" src="frequency-dark.png" alt="Spectrogram of the greeting, with frequencies from 0 to 8 kHz and time increasing from left to right"><span></span></div>
 <div class="model-credit"><span>AI-generated speech</span> · <a href="https://huggingface.co/aangelakis/STOMA-VoxCPM2-F-LoRA">STOMA-VoxCPM2-F-LoRA</a></div>
 </div>
